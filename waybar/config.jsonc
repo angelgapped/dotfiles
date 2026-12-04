@@ -2,7 +2,7 @@
 {
     "layer": "top", 
     "exclusive": "false",
-    "position": "bottom", 
+    "position": "top", 
     "mod": "dock",
       // "height": 42, 
       // "width": 1280, // Waybar width
