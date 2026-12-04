@@ -1,0 +1,7 @@
+hl.on("hyprland.start", function()
+    hl.exec_cmd("sleep 1 && hyprctl reload")
+    hl.exec_cmd("swaync")
+    hl.exec_cmd("waybar")
+    hl.exec_cmd("hyprpaper")
+    hl.exec_cmd("hyprctl setcursor Bibata-Modern-Classic 24")
+end)
